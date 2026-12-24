@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Build artifacts
+dist_SiT*/
+build_SiT*/
+*.spec.bak
+*.exe
+*.zip
+
+# Local diagnostics / screenshots
+_*.log
+_*.txt
+_*.png
+shots/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
